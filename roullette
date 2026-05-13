@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roleta Casino</title>
+<style>
+    body {
+        background: #0f172a;
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding-top: 50px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    #numero {
+        font-size: 100px;
+        margin: 40px;
+        transition: 0.1s;
+    }
+
+    .vermelho {
+        color: red;
+    }
+
+    .preto {
+        color: white;
+    }
+
+    .verde {
+        color: lime;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        background: gold;
+        font-weight: bold;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+    }
+</style>
+</head>
+<body>
+
+<h1>🎰 Roleta de Casino 🎰</h1>
+
+<div id="numero">0</div>
+
+<button onclick="rodar()">RODAR ROLETA</button>
+</html>
